@@ -21,7 +21,6 @@ DOMAIN,share.dmhy.org
 DOMAIN,u2.dmhy.org
 # emby 公益 临时禁直连
 DOMAIN-SUFFIX,cn2gias.uk
-DOMAIN-SUFFIX,28.al
 DOMAIN,emby.hohai.eu.org
 DOMAIN,glados.rocks
 DOMAIN,freestream.startspoint.com
