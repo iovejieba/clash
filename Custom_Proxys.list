@@ -20,7 +20,6 @@ DOMAIN,production.cloudflare.docker.com
 DOMAIN,share.dmhy.org
 DOMAIN,u2.dmhy.org
 # emby 公益 临时禁直连
-DOMAIN,micro.cr18.eu.org
 DOMAIN-SUFFIX,cn2gias.uk
 DOMAIN,emby.hohai.eu.org
 DOMAIN,glados.rocks
